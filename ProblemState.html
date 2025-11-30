@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electricity Bill</title>
+    <link rel="stylesheet" type="text/css" href="ProblemState.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Electricity Bill Calculator</h1>
+        <h3> AMAN RAj ID - 2500030448 </h3>
+        <h4>Current Tarrif Slab</h4>
+    
+
+    <table>
+        <tr>
+            <th>Units</th>
+            <th>Rate Per Unit($)</th>
+        </tr>
+        <tr>
+            <td>0-100</td>
+            <td>5</td>
+        </tr>
+         <tr>
+            <td>101-200</td>
+            <td>7</td>
+        </tr>
+         <tr>
+            <td>200 and above</td>
+            <td>10</td>
+        </tr>
+
+
+    </table>
+    <input type="number" id="units" placeholder="Enter Units Consumed">
+    <button onclick="calculateBill()">Calculate Bill</button>
+     
+
+    <div class="result" id="result"></div>
+    <div class="error" id="error"></div>
+
+    </div>
+    <script src="ProblemState.js"></script>
+    
+</body>
+</html>
